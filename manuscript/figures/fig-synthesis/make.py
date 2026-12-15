@@ -183,7 +183,7 @@ def build(*, slide: bool) -> None:
             "h": 0.228,
             "obs": [
                 ("✓", "observed", "Visible in-thread corrections\n(62/79 [58–63]; 14/60 [13–16])"),
-                ("✓", "observed", "Separate PR review: 47 findings;\n43 replies cite a fixing commit"),
+                ("✓", "observed", "Separate PR review: 47 findings;\n43 replies cite a commit to the flagged file"),
                 ("✓", "observed", "Shared-agent policy edit (Case B,\nonce; compliance unmeasured)"),
             ],
             "mis": [

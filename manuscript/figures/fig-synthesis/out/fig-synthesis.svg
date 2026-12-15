@@ -672,7 +672,7 @@ z
    </g>
    <g id="text_32">
     <text style="font-size: 4.95px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(84.996 209.496017)">Separate PR review: 47 findings;</text>
-    <text style="font-size: 4.95px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(84.996 215.139017)">43 replies cite a fixing commit</text>
+    <text style="font-size: 4.95px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(84.996 215.139017)">43 replies cite a commit to the flagged file</text>
    </g>
    <g id="text_33">
     <text style="font-weight: 700; font-size: 4.95px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #006b4e" x="80.316" y="243.145543" transform="rotate(-0 80.316 243.145543)">✓</text>
