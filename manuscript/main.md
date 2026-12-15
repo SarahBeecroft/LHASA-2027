@@ -2,7 +2,7 @@
 title: "Coordinating Long-Horizon Agentic Science with GitHub"
 subtitle: "Working draft. Markdown-first (#61). Not for submission."
 author:
-  - "AUTHOR LIST TO BE CONFIRMED BY ROB (see SUBMISSION.md)"
+  - "George Bouras and Robert A.m Edwards"
 keywords: [agentic AI, long-horizon scientific discovery, HPC, human-in-the-loop, provenance, Git]
 bibliography: references.bib
 link-citations: true
