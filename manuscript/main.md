@@ -74,48 +74,40 @@ needs to recover (Figure 1).
 
 ![Illustrative project continuity across interrupted sessions on two HPC systems. Git tracks context and evidence, while issues record dialogue and human decisions. Authoritative data and full analyses remain in the research workspaces. Gaps and spacing represent no measured durations.](figures/fig-horizon.png){#fig:horizon}
 
-This paper examines that record. We do not report the scientific results
-the system supported. Instead, we treat its repository, 779 issue and
-pull-request comments and Git history as operational evidence, and ask three
-questions:
+In this paper we explore the outcomes of nearly 800 issue and pull requests over a 16 weeks period, exploring the Git history to ask three questions:
 
 - **RQ1, continuity:** does the shared record let later sessions, other
-  agents and other machines pick up a question where it was left?
+  agents, and other machines pick up a question where it was left?
 - **RQ2, correction:** what correction-announcing comments are observable, what
   prompts the corrections, and what does the record fail to capture?
-- **RQ3, authority:** where do humans direct or gate the work, and can the
-  record show who acted?
+- **RQ3, authority:** where do humans direct or gate the work, can the
+  record show who acted, and can the agents learn to reduce that intervention?
 
-The aggregate analysis is retrospective, over a frozen 15.5-week record. A
+The aggregate analysis is retrospective, over a frozen ~16-week record. A
 separate prospective case covers a later, bounded interval: the preparation
-of this paper, recorded by participating agents as it happened.
+of this paper, recorded by participating agents, as it happened.
 
 Our contributions are:
 
 1. **An architecture and handoff protocol** built from Git and GitHub
-   primitives. It separates durable project context, consultation-specific
-   evidence, issue dialogue and local authority over data and execution
+   primitives. It separates long-horizon project context, consultation-specific
+   evidence, issue dialogue, and local authority over data and execution
    (Section "Architecture and Handoff Protocol").
-2. **A descriptive evaluation from the operational record.** It uses frozen
+2. **A descriptive evaluation from our experiences.** It uses frozen
    denominators, two blinded coding passes with adjudication, and
-   explicit missingness, plus three longitudinal cases and an audit of
-   automated review. One case is a prospective study of how this paper was
+   explicit missingness, plus three long-horizon longitudinal cases and an audit of
+   automated review. The last case is a prospective study of how this paper was
    prepared (Sections "Deployment and Evaluation Methods" to "Case
    Studies").
-3. **Lessons and limitations for HPC agent systems**: identity and
-   permissions, scheduler integration, provenance of derived artifacts,
-   concurrent agents and evaluation. We separate what the record demonstrates
-   from extensions we propose (Section "Discussion: Lessons for HPC").
+3. **Lessons and limitations for HPC agent systems**: the main issues we ran into involve identity and permissions, scheduler integration, provenance of derived artifacts, concurrent agents, and evaluation. We separate what the record demonstrates from extensions we propose (Section "Discussion: Lessons for HPC").
 
-We make no claim of autonomy or of productivity gains. The evaluation is
-observational. Its authors built and use the system, and the AI agents that
-worked in it also drafted, coded and reviewed this evaluation.
+Our evaluation is observational, and we built and use the system. This paper is also not unbiased: the AI agents that worked in it also drafted, coded and reviewed this evaluation.
 
 <!-- ===== sections/related-work.md | owner: related work (Antigravity) ===== -->
 
 # Related Work
 
-Agent Handoffs sits at the intersection of three established areas: agentic AI for science and software engineering, scientific workflow management on high-performance computing (HPC) infrastructure, and provenance-oriented research collaboration. Rather than replacing execution engines or formal provenance standards, it addresses an operational coordination gap across isolated runtime and authority boundaries.
+Agent Handoffs sits at the intersection of three established areas: long-horizon agentic AI for science and software engineering, scientific workflow management on high-performance computing (HPC) infrastructure, and provenance-oriented research collaboration. Rather than replacing execution engines or formal provenance standards, it addresses an operational coordination gap across isolated runtime and authority boundaries.
 
 ## Scientific and Multi-Agent AI Systems
 
