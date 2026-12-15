@@ -9,4 +9,4 @@ owner: Codex
 status: Owner re-rendered after Antigravity audit; independent recheck requested.
 caveat: Conceptual sequence. Session lengths, gaps and any specific sequence of runs are illustrative.
 source: fig-horizon/make.py and fig-horizon/svg_diagram.py
-renders: fig-horizon/out/fig-horizon.{svg,pdf,png} and fig-horizon/out/fig-horizon-slide.{svg,pdf,png}
+renders: ../fig-horizon.{svg,pdf,png} and ../fig-horizon-slide.{svg,pdf,png}

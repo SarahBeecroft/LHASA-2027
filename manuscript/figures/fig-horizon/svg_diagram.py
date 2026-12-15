@@ -77,8 +77,7 @@ class Diagram:
 
 def render(directory, slug, title, alt, height, make_diagram):
     """Write editable SVG, PDF at figure width, and PNG at print or slide size."""
-    out = Path(directory) / "out"
-    out.mkdir(exist_ok=True)
+    out = Path(directory).resolve().parent  # renders live flat in manuscript/figures/
     for variant in ("paper", "slide"):
         slide = variant == "slide"
         name = slug + ("-slide" if slide else "")

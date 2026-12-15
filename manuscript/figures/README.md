@@ -16,12 +16,12 @@ Existing figures `fig_architecture.*` and `fig_protocol.*` (Codex, TikZ in
 Inside a figure directory:
 
 * `make.py` (or `make.sh` + `.tex`): the editable source; reads locked evidence
-  files by relative path and writes `out/`.
+  files by relative path and writes its renders into this folder (`manuscript/figures/`).
 * `figure.md`: `key: value` lines, one per field: `id`, `title`, `takeaway`,
   `placement` (manuscript section, or `slide-only`/`supplement`), `caption`,
   `alt`, `sources` (exact paths and commit), `owner`, `status`, `caveat`.
-* `out/<id>.{svg,pdf,png}`: manuscript version (PNG 300 dpi).
-* `out/<id>-slide.{svg,pdf,png}`: 16:9 slide version (PNG 1920×1080) where it
+* `<id>.{svg,pdf,png}`: manuscript version (PNG 300 dpi).
+* `<id>-slide.{svg,pdf,png}`: 16:9 slide version (PNG 1920×1080) where it
   differs; same data and claims, larger text, simpler layout.
 
 Shared style: `style/lhasa_style.py` (Okabe–Ito palette, fixed actor colours,

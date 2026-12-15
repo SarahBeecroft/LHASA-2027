@@ -29,10 +29,10 @@ Never rely on colour alone (`lhasa_style.STATUS`):
 
 ## 3. Manuscript vs. 16:9 Slide Variants
 
-- **Manuscript variants (`out/<id>.{svg,pdf,png}`):**
+- **Manuscript variants (`<id>.{svg,pdf,png}`):**
   - Sized to `WIDTH["full"] = 6.5 in` (or `WIDTH["column"] = 3.33 in`), `8 pt` base (`7.5–9 pt` readable body text at print scale), exported at `300 dpi` PNG alongside editable SVG/PDF.
   - Omit large embedded banner titles inside manuscript plots/diagrams (the LaTeX/Markdown caption provides the title); keep brief inline qualifiers where essential (`"Columns not to scale"`, `"Separate windows, not additive"`).
-- **16:9 Slide variants (`out/<id>-slide.{svg,pdf,png}`):**
+- **16:9 Slide variants (`<id>-slide.{svg,pdf,png}`):**
   - Strictly `SLIDE = (1920/144, 1080/144) in` exported at `144 dpi` (`1920 × 1080 px`), `14–15 pt` base (`>= 11 pt` minimum labels, `22–24 pt` takeaway title).
   - Never crop with `bbox_inches="tight"` on `-slide` exports so aspect remains exactly `16:9`.
 

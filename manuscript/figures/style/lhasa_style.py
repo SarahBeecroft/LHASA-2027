@@ -10,8 +10,8 @@ all figures stay consistent.
     apply()                      # rcParams
     fig = new_figure("full", h=3.0)
     ...
-    save(fig, os.path.join(HERE, "out"), "fig-xyz")          # manuscript
-    save(fig2, os.path.join(HERE, "out"), "fig-xyz-slide", slide=True)
+    save(fig, os.path.dirname(HERE), "fig-xyz")          # manuscript
+    save(fig2, os.path.dirname(HERE), "fig-xyz-slide", slide=True)
 
 Rules: Okabe-Ito colour-blind-safe palette; one fixed colour per actor or
 system across all figures; status is encoded redundantly by colour AND

@@ -17,7 +17,7 @@ figure placement are still being finalised.
 | `manuscript/main.md` | The full draft, **generated** from the section files. Read this one. |
 | `manuscript/sections/` | Section sources. Edit these, not `main.md`. |
 | `manuscript/references.bib` | Verified references. |
-| `manuscript/figures/` | Figures. Each `fig-*/` has `make.py`, `figure.md` (caption, alt text, sources, caveats) and `out/` with SVG, PDF and PNG, plus a 1920×1080 `-slide` variant. See `figures/INVENTORY.md` and `figures/STYLE.md`. |
+| `manuscript/figures/` | Figures. All rendered figures sit directly in this folder (`<id>.svg/.pdf/.png`, plus a 1920×1080 `<id>-slide` variant). Each `fig-*/` subfolder holds that figure's `make.py` and `figure.md` (caption, alt text, sources, caveats). See `figures/INVENTORY.md` and `figures/STYLE.md`. |
 | `manuscript/tools/` | `assemble.py` builds `main.md` and runs checks; `render_preview.sh` makes a PDF preview. |
 | `evidence/sections/evaluation.md` | The evaluation section (aggregate evidence and case studies). |
 | `evidence/` | Methods, coding codebook, self-study protocol, and aggregate tables used by the text and figures. |

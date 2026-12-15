@@ -9,4 +9,4 @@ owner: Codex
 status: Owner re-rendered after Antigravity audit; independent recheck requested.
 caveat: Login attribution does not establish effective access or individual authorisation. No dispatcher activity is counted; no automatic activation was observed in Case E.
 source: fig-authority/make.py and fig-horizon/svg_diagram.py
-renders: fig-authority/out/fig-authority.{svg,pdf,png} and fig-authority/out/fig-authority-slide.{svg,pdf,png}
+renders: ../fig-authority.{svg,pdf,png} and ../fig-authority-slide.{svg,pdf,png}

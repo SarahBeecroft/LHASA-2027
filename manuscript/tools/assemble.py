@@ -12,7 +12,7 @@ only; pandoc is not required (it renders main.md later).
 Figures (#61 figure round):
   * a line `::: figure fig-xyz` in a section is replaced by the Pandoc
     figure for that id, with caption from figures/<dir>/figure.md (single
-    source for captions) and image figures/<dir>/out/fig-xyz.png; its
+    source for captions) and image figures/fig-xyz.png; its
     Pandoc id is fig:xyz;
   * cross-references are written `Figure {{fig:xyz}}` / `Table {{tbl:xyz}}`
     and numbered here by order of definition, so numbers cannot drift;
@@ -70,7 +70,7 @@ for path, owner, shift in PARTS:
         if anchor in t:
             errors.append(f"legacy figure anchor {anchor} in {rel}; use a Pandoc figure id")
     # evaluation.md figure path is relative to evidence/sections/
-    t = t.replace("](../derived/fig_weekly_activity.pdf)", "](../evidence/derived/fig_weekly_activity.png)")
+    t = t.replace("](../../manuscript/figures/fig_weekly_activity.pdf)", "](figures/fig_weekly_activity.png)")
     chunks.append(f"<!-- ===== {rel} | owner: {owner} ===== -->\n\n{t}")
 
 # Figure directives: caption and image from the figure inventory records.
@@ -92,7 +92,7 @@ def _figure(mm):
         errors.append(f"figure directive: unknown id {fid}")
         return mm.group(0)
     d, r = FIGS[fid]
-    img = f"figures/{d}/out/{fid}.png"
+    img = f"figures/{fid}.png"
     return f"![{r['caption']}]({img}){{#fig:{fid[4:]}}}"
 
 

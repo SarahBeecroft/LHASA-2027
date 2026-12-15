@@ -8,7 +8,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 out=${1:-${TMPDIR:-/tmp}/lhasa_main_preview.pdf}
 python3 -I tools/assemble.py
-pandoc main.md --citeproc --pdf-engine=lualatex --resource-path=.:../evidence/derived \
+pandoc main.md --citeproc --pdf-engine=lualatex --resource-path=.:figures \
   -V mainfont="DejaVu Serif" -V monofont="DejaVu Sans Mono" \
   -V geometry:margin=2.2cm -V fontsize=10pt -V colorlinks -o "$out"
 echo "preview: $out"

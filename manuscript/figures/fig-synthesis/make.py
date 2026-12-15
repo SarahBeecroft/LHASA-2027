@@ -260,7 +260,7 @@ def build(*, slide: bool) -> None:
         cy -= rh + 0.009
 
     stem = "fig-synthesis-slide" if slide else "fig-synthesis"
-    save(fig, os.path.join(HERE, "out"), stem, slide=slide)
+    save(fig, os.path.dirname(HERE), stem, slide=slide)
 
 
 if __name__ == "__main__":
