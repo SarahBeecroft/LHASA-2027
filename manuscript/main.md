@@ -72,7 +72,7 @@ The coordination layer does not automatically activate agents or dispatch
 jobs. Its purpose is to preserve what the next session, agent or person
 needs to recover (Figure 1).
 
-![Illustrative project continuity across interrupted sessions on two HPC systems. Git tracks context and evidence, while issues record dialogue and human decisions. Authoritative data and full analyses remain in the research workspaces. Gaps and spacing represent no measured durations.](figures/fig-horizon/out/fig-horizon.png){#fig:horizon}
+![Illustrative project continuity across interrupted sessions on two HPC systems. Git tracks context and evidence, while issues record dialogue and human decisions. Authoritative data and full analyses remain in the research workspaces. Gaps and spacing represent no measured durations.](figures/fig-horizon.png){#fig:horizon}
 
 This paper examines that record. We do not report the scientific results
 the system supported. Instead, we treat its repository, 779 issue and
@@ -264,7 +264,7 @@ across many consultations, rather than in single long-running exchanges.
 
 ![Weekly Git commits, human-account issue and pull-request comments, and the
 automated reviewer's conversation comments (not its 47 inline findings),
-27 Aug–14 Dec 2026 (freeze). Counts are records, not effort.](../evidence/derived/fig_weekly_activity.png){#fig:weekly}
+27 Aug–14 Dec 2026 (freeze). Counts are records, not effort.](figures/fig_weekly_activity.png){#fig:weekly}
 
 **Correction-announcing comments are visible** (Figure 5). Of the 79 header matches, 62
 announce a correction or withdrawal of an earlier claim, number, label,
@@ -286,7 +286,7 @@ external-AI review identifiable from the text (4), an explicitly named human
 (4) and another agent on the same system (1). <!-- E08 --> Because the comments stay in the
 record, a reader can see both a claim and its later withdrawal.
 
-![Correction-announcing comments and coder agreement. (A) Share coded C (announces a correction) in each stratum. Orange bands show the range if the 12 flagged items were coded the other way. The whisker is the exact 95% binomial interval for the random sample and reflects sampling only; the header stratum is a census. (B) Pairwise Cohen's κ between the three AI coders for C versus not-C, by stratum. (C) The 62 observed header-match corrections and the design-based estimate for the non-matching comments. The estimate reflects sampling uncertainty only, assumes accurate labels and does not validate classifier recall.](figures/fig-correction/out/fig-correction.png){#fig:correction}
+![Correction-announcing comments and coder agreement. (A) Share coded C (announces a correction) in each stratum. Orange bands show the range if the 12 flagged items were coded the other way. The whisker is the exact 95% binomial interval for the random sample and reflects sampling only; the header stratum is a census. (B) Pairwise Cohen's κ between the three AI coders for C versus not-C, by stratum. (C) The 62 observed header-match corrections and the design-based estimate for the non-matching comments. The estimate reflects sampling uncertainty only, assumes accurate labels and does not validate classifier recall.](figures/fig-correction.png){#fig:correction}
 
 **Automated review as a separate check.** A separately authenticated
 reviewer was invoked on 11 of 16 pull requests, all created in the second
@@ -359,7 +359,7 @@ every CLI agent's configuration. The system "learned" only through
 human-approved edits to persistent text. We did not measure later compliance
 with the rule.
 
-![Case B, at the abstract level cleared for publication. A claim retracted 18 minutes after it was posted resurfaced 25 days later: the generating script had been fixed the next day, but the derived files were not regenerated. A reviewer reading the durable thread caught the error. The correction then propagated at three levels of durable state: (1) the thread, (2) a project rule with a content-hash tool, whose two defects automated review found before merge, and (3) the shared policy installed into every CLI agent's configuration. Columns are ordered, not to scale. Later compliance with the rule was not measured.](figures/fig-caseB/out/fig-caseB.png){#fig:caseB}
+![Case B, at the abstract level cleared for publication. A claim retracted 18 minutes after it was posted resurfaced 25 days later: the generating script had been fixed the next day, but the derived files were not regenerated. A reviewer reading the durable thread caught the error. The correction then propagated at three levels of durable state: (1) the thread, (2) a project rule with a content-hash tool, whose two defects automated review found before merge, and (3) the shared policy installed into every CLI agent's configuration. Columns are ordered, not to scale. Later compliance with the rule was not measured.](figures/fig-caseB.png){#fig:caseB}
 
 **C: Automated review.** The aggregate figures are given above. Review was
 requested explicitly by comments on the pull request (29 requests), not
@@ -428,7 +428,7 @@ agents' local sessions were not observed, so their human interactions are
 missing from the ledger. This case is an intentional demonstration, observed
 by a participant, and not an independent validation.
 
-![Case E: every ledger event up to the cutoff (11:10 UTC, 14 December 2026), by actor and window (20, 24 and 27 events). The baseline is reconstructed from records made before the ledger began, and the cutoff and window split were fixed by protocol amendments after some events had been observed. Hollow markers are events with bounded times or inferred events; the dashed bar is the time bound of the inferred relay (7). The dispatcher proposal (8) was not used. Later integration and reviews are neither shown nor counted, and the other agents' local sessions were not observed.](figures/fig-caseE/out/fig-caseE.png){#fig:caseE}
+![Case E: every ledger event up to the cutoff (11:10 UTC, 14 December 2026), by actor and window (20, 24 and 27 events). The baseline is reconstructed from records made before the ledger began, and the cutoff and window split were fixed by protocol amendments after some events had been observed. Hollow markers are events with bounded times or inferred events; the dashed bar is the time bound of the inferred relay (7). The dispatcher proposal (8) was not used. Later integration and reviews are neither shown nor counted, and the other agents' local sessions were not observed.](figures/fig-caseE.png){#fig:caseE}
 
 **Failures and gaps.** The record also shows the following, which we treat as
 design requirements rather than anecdotes <!-- D-1..7; D7 is the convention drift under Protocol adherence -->:

@@ -32,4 +32,4 @@ sources: evidence/make_figures.py; evidence/derived/weekly_activity.tsv
 owner: Claude
 status: existing
 caveat: Unchanged; not yet restyled to the shared palette (optional).
-png: ../../evidence/derived/fig_weekly_activity.png
+png: fig_weekly_activity.png

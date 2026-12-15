@@ -97,7 +97,7 @@ across many consultations, rather than in single long-running exchanges.
 
 ![Weekly Git commits, human-account issue and pull-request comments, and the
 automated reviewer's conversation comments (not its 47 inline findings),
-27 Aug–14 Dec 2026 (freeze). Counts are records, not effort.](../derived/fig_weekly_activity.pdf){#fig:weekly}
+27 Aug–14 Dec 2026 (freeze). Counts are records, not effort.](../../manuscript/figures/fig_weekly_activity.pdf){#fig:weekly}
 
 **Correction-announcing comments are visible** (Figure {{fig:correction}}). Of the 79 header matches, 62
 announce a correction or withdrawal of an earlier claim, number, label,

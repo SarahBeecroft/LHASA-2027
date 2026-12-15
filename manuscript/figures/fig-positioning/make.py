@@ -171,7 +171,7 @@ def build(*, slide: bool) -> None:
         cy -= row_h + gap
 
     stem = "fig-positioning-slide" if slide else "fig-positioning"
-    save(fig, os.path.join(HERE, "out"), stem, slide=slide)
+    save(fig, os.path.dirname(HERE), stem, slide=slide)
 
 
 if __name__ == "__main__":

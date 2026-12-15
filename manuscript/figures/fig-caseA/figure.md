@@ -9,4 +9,4 @@ owner: Codex
 status: Owner re-rendered after Antigravity audit; independent recheck requested.
 caveat: The 31 min and 14 min compare distinct pairs of records. The ≈42 h window contains 13 comments and is not the time to first release. The issue carries a route and evidence without starting execution. No named staff, maintainers, collaborators or data appear in the graphic.
 source: fig-caseA/make.py and fig-horizon/svg_diagram.py
-renders: fig-caseA/out/fig-caseA.{svg,pdf,png} and fig-caseA/out/fig-caseA-slide.{svg,pdf,png}
+renders: ../fig-caseA.{svg,pdf,png} and ../fig-caseA-slide.{svg,pdf,png}

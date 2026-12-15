@@ -140,8 +140,8 @@ def figure(slide):
     return fig
 
 
-save(figure(False), os.path.join(HERE, "out"), "fig-correction")
-save(figure(True), os.path.join(HERE, "out"), "fig-correction-slide", slide=True)
+save(figure(False), os.path.dirname(HERE), "fig-correction")
+save(figure(True), os.path.dirname(HERE), "fig-correction-slide", slide=True)
 
 # ---- companion: triggers of the 62 header-match corrections (no extrapolation)
 TRIG = [("self", "Posting agent's own check", INK, None),
@@ -172,6 +172,6 @@ def triggers(slide):
     return fig
 
 
-save(triggers(False), os.path.join(HERE, "out"), "fig-triggers")
-save(triggers(True), os.path.join(HERE, "out"), "fig-triggers-slide", slide=True)
+save(triggers(False), os.path.dirname(HERE), "fig-triggers")
+save(triggers(True), os.path.dirname(HERE), "fig-triggers-slide", slide=True)
 print(f"fig-correction: ok (est {est_extra:.1f}/{est_total:.1f}, {tot_lo:.1f}-{tot_hi:.1f}, share {share:.3f} {share_lo:.3f}-{share_hi:.3f})")

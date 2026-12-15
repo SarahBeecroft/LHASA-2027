@@ -2,7 +2,7 @@
 """fig-corpus: evidence corpus and coding design (owner: Claude, #61).
 
 All counts are read from the locked evidence tables; see figure.md.
-    python3 make.py        # writes out/fig-corpus.{svg,pdf,png} and -slide
+    python3 make.py        # writes ../fig-corpus.{svg,pdf,png} and -slide
 """
 import os
 import sys
@@ -98,7 +98,7 @@ fig = new_figure("full", h=4.0)
 ax = canvas(fig, 100, 63)
 ax.set_ylim(-3.5, 63)
 draw(ax, 7)
-save(fig, os.path.join(HERE, "out"), "fig-corpus")
+save(fig, os.path.dirname(HERE), "fig-corpus")
 
 apply(slide=True)
 fig = new_figure(slide=True)
@@ -106,5 +106,5 @@ ax = canvas(fig, 100, 63, rect=(0.04, 0.05, 0.92, 0.80))
 ax.set_ylim(-3.5, 63)
 fig.text(0.04, 0.93, "What was counted, sampled and coded", fontsize=24, weight="bold", va="center")
 draw(ax, 12)
-save(fig, os.path.join(HERE, "out"), "fig-corpus-slide", slide=True)
+save(fig, os.path.dirname(HERE), "fig-corpus-slide", slide=True)
 print("fig-corpus: ok")

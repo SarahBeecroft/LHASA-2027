@@ -10,7 +10,7 @@ def main():
     figures = ("fig-horizon", "fig-caseA", "fig-authority")
     gallery = Image.new("RGB", (1500, 282), "white")
     for column, name in enumerate(figures):
-        with Image.open(HERE.parent / name / "out" / f"{name}-slide.png") as slide:
+        with Image.open(HERE.parent / f"{name}-slide.png") as slide:
             gallery.paste(slide.convert("RGB").resize((500, 281), Image.Resampling.LANCZOS),
                           (500 * column, 0))
     gallery.save(HERE / "contact-sheet.png")
