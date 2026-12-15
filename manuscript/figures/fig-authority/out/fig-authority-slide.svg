@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc"><title id="title">Who can advise, act and approve?</title><desc id="desc">External AI advises, the investigator can relay and approve, and local agents execute subject to permissions. Shared account attribution differs from the separate reviewer identity. Machine identities and automatic activation are proposed.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#555555"/></marker></defs><rect width="1200" height="675" fill="white"/><g transform="translate(100,55.0)" font-family="DejaVu Sans, sans-serif"><text x="20" y="39" font-size="36" fill="#222222" font-weight="700" text-anchor="start">Who can advise, act and approve?</text>
+<text x="20" y="76" font-size="25" fill="#555555" font-weight="400" text-anchor="start">Observed authority and attribution</text>
+<rect x="20" y="106" width="283" height="119" rx="10" fill="#F9ECF3" stroke="none" stroke-width="2"/>
+<rect x="20" y="116" width="5" height="99" rx="2" fill="#CC79A7" stroke="none" stroke-width="2"/>
+<text x="36" y="136" font-size="25" fill="#222222" font-weight="700" text-anchor="start">External AI</text>
+<text x="36" y="167" font-size="23" fill="#222222" font-weight="400" text-anchor="start">Reviews evidence</text>
+<text x="36" y="194" font-size="23" fill="#222222" font-weight="400" text-anchor="start">and returns advice</text>
+<rect x="359" y="106" width="282" height="119" rx="10" fill="#FCEDE6" stroke="none" stroke-width="2"/>
+<rect x="359" y="116" width="5" height="99" rx="2" fill="#D55E00" stroke="none" stroke-width="2"/>
+<text x="375" y="136" font-size="25" fill="#222222" font-weight="700" text-anchor="start">Investigator</text>
+<text x="375" y="167" font-size="23" fill="#222222" font-weight="400" text-anchor="start">Can relay advice</text>
+<text x="375" y="194" font-size="23" fill="#222222" font-weight="400" text-anchor="start">and approve release</text>
+<rect x="697" y="106" width="283" height="119" rx="10" fill="#E6F4FB" stroke="none" stroke-width="2"/>
+<rect x="697" y="116" width="5" height="99" rx="2" fill="#56B4E9" stroke="none" stroke-width="2"/>
+<text x="713" y="136" font-size="25" fill="#222222" font-weight="700" text-anchor="start">Local agents</text>
+<text x="713" y="167" font-size="23" fill="#222222" font-weight="400" text-anchor="start">Execute within site</text>
+<text x="713" y="194" font-size="23" fill="#222222" font-weight="400" text-anchor="start">and harness limits</text>
+<polyline points="306,165 353,165" fill="none" stroke="#555555" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="644,165 691,165" fill="none" stroke="#555555" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="20" y="250" width="467" height="145" rx="10" fill="#F0F2F3" stroke="#B8BEC3" stroke-width="2"/>
+<text x="38" y="283" font-size="25" fill="#222222" font-weight="700" text-anchor="start">Shared GitHub account</text>
+<text x="38" y="321" font-size="23" fill="#222222" font-weight="400" text-anchor="start">Human and agent posts can share</text>
+<text x="38" y="352" font-size="23" fill="#222222" font-weight="400" text-anchor="start">one login, obscuring actor identity.</text>
+<rect x="513" y="250" width="467" height="145" rx="10" fill="#F0F2F3" stroke="#999999" stroke-width="2"/>
+<text x="531" y="283" font-size="25" fill="#222222" font-weight="700" text-anchor="start">Separate review bot identity</text>
+<text x="531" y="321" font-size="23" fill="#222222" font-weight="400" text-anchor="start">Optional PR reviewer leaves findings</text>
+<text x="531" y="352" font-size="23" fill="#222222" font-weight="400" text-anchor="start">under its own account.</text>
+<text x="20" y="444" font-size="26" fill="#222222" font-weight="700" text-anchor="start">Proposed extensions</text>
+<polyline points="20,460 980,460" fill="none" stroke="#555555" stroke-width="3" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<text x="20" y="500" font-size="26" fill="#222222" font-weight="700" text-anchor="start">Distinct machine identities</text>
+<text x="20" y="534" font-size="23" fill="#222222" font-weight="400" text-anchor="start">Scope and attribute agent actions</text>
+<text x="513" y="500" font-size="26" fill="#222222" font-weight="700" text-anchor="start">Automatic activation</text>
+<text x="513" y="534" font-size="23" fill="#222222" font-weight="400" text-anchor="start">Issue updates did not start agents</text></g></svg>

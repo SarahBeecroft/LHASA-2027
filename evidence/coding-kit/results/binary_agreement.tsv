@@ -1,0 +1,10 @@
+pair	stratum	agree	n	kappa
+Claude-codex	all	121	139	0.741742
+Claude-codex	match	74	79	0.816535
+Claude-codex	nonmatch	47	60	0.207317
+Claude-antigravity	all	122	139	0.755712
+Claude-antigravity	match	71	79	0.723050
+Claude-antigravity	nonmatch	51	60	0.451220
+codex-antigravity	all	120	139	0.725838
+codex-antigravity	match	70	79	0.683014
+codex-antigravity	nonmatch	50	60	0.509002

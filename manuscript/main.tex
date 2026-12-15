@@ -1,0 +1,39 @@
+% LHASA 2027 working manuscript; not ready for submission.
+% The supplied ACM sample uses DocumentMetadata for tagged output.
+% Enable the sample's metadata with a compatible TeX distribution after validation.
+% \DocumentMetadata{pdfversion=2.0,pdfstandard=ua-2,testphase=latest,
+% tagging=on,tagging-setup={math/setup=mathml-SE},lang=en}
+\documentclass[manuscript,screen,review]{acmart}
+% Review-only placeholders: confirm anonymity, authors and metadata with organisers.
+\setcopyright{none}
+\settopmatter{printacmref=false}
+\acmConference[LHASA 2027]{LHASA: Scaling Long-Horizon Agentic AI Systems for Scientific Discovery}{}{}
+\begin{document}
+\title{Agent Handoffs: Persistent, Human-Guided Scientific Discovery Across AI Agents and HPC Systems}
+% Working author placeholder only; Rob to confirm final authors and review anonymity.
+\author{Robert A. Edwards}
+\affiliation{\institution{Flinders University}\city{Adelaide}\country{Australia}}
+\begin{abstract}
+% Draft only: replace with evidence-backed abstract (maximum 250 words).
+Scientific investigations frequently span multiple computational sessions, evolve as evidence accumulates, and require coordination between human researchers, artificial intelligence agents and heterogeneous computing environments. We describe Agent Handoffs, an issue- and version-control-based approach to maintaining project context and transferring compact evidence between local execution agents and external reasoning agents. The system separates persistent project state, consultation-specific evidence, issue-based dialogue and authoritative local analyses. This paper will examine the architecture, operational case studies, and implications for long-horizon scientific computing, with particular attention to human oversight, provenance, continuity and limitations.
+\end{abstract}
+% Add validated ACM CCS concepts and keywords before submission if required.
+\maketitle
+\section{Introduction}
+% Motivate long-horizon, evidence-driven scientific work; state supported contributions.
+\section{Related Work}
+% Verified citations only.
+\section{Architecture and Handoff Protocol}
+% Actors, persistent state, evidence snapshots, issues, return prompts, trust boundaries.
+\section{Deployment and Evaluation Methods}
+% Evidence freeze, sampling criteria, metrics, HPC environments, limitations of timestamps.
+\section{Operational Case Studies}
+% Documented examples only; publish only approved, sanitised details.
+\section{Discussion and Limitations}
+% Observed vs proposed capabilities, reproducibility, governance, scheduling, failure recovery.
+\section{Conclusion}
+% Evidence-backed conclusions only.
+% Add approved acknowledgements and AI-use disclosure in accordance with ACM policy.
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+\end{document}
