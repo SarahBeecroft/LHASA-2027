@@ -1,0 +1,34 @@
+stratum	measure	category	value	denominator
+header_match	label	C	62	79
+header_match	label	F	8	79
+header_match	label	N	9	79
+header_match	trigger	automated_pr_review	9	62
+header_match	trigger	external_ai_review	4	62
+header_match	trigger	human_explicit	4	62
+header_match	trigger	human_or_external_ai_unattributable	13	62
+header_match	trigger	other_agent	1	62
+header_match	trigger	self	31	62
+nonmatch_sample	label	C	14	60
+nonmatch_sample	label	F	2	60
+nonmatch_sample	label	N	44	60
+nonmatch_sample	trigger	automated_pr_review	2	14
+nonmatch_sample	trigger	external_ai_review	1	14
+nonmatch_sample	trigger	human_or_external_ai_unattributable	4	14
+nonmatch_sample	trigger	self	7	14
+nonmatch_sample	proportion_C_exact95_lo		0.1338	60
+nonmatch_sample	proportion_C_exact95_hi		0.3604	60
+header_match	pair_label_raw_agree	claude_vs_codex	74	79
+header_match	pair_label_kappa	claude_vs_codex	0.829	79
+header_match	pair_label_raw_agree	claude_vs_antigravity	71	79
+header_match	pair_label_kappa	claude_vs_antigravity	0.743	79
+header_match	pair_label_raw_agree	codex_vs_antigravity	70	79
+header_match	pair_label_kappa	codex_vs_antigravity	0.705	79
+nonmatch_sample	pair_label_raw_agree	claude_vs_codex	44	60
+nonmatch_sample	pair_label_kappa	claude_vs_codex	0.234	60
+nonmatch_sample	pair_label_raw_agree	claude_vs_antigravity	50	60
+nonmatch_sample	pair_label_kappa	claude_vs_antigravity	0.422	60
+nonmatch_sample	pair_label_raw_agree	codex_vs_antigravity	48	60
+nonmatch_sample	pair_label_kappa	codex_vs_antigravity	0.518	60
+all	coder_agrees_with_adjudicated	claude	124	139
+all	coder_agrees_with_adjudicated	codex	123	139
+all	coder_agrees_with_adjudicated	antigravity	132	139

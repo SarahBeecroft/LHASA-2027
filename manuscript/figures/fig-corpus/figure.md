@@ -1,0 +1,10 @@
+id: fig-corpus
+title: Evidence corpus and coding design
+takeaway: Every count in the correction analysis has an explicit denominator, and the codes come from three AI coders with adjudication, not from human validation.
+placement: candidate, Deployment and Evaluation Methods (after "Definitions and classifiers"), if space permits; otherwise supplement
+caption: Evidence corpus and coding design. (A) Of the 779 conversation comments in the frozen record, 754 were posted under the shared account. All 79 with a correction keyword in the header, plus a simple random sample of 60 of the other 675, form a 139-item coding kit. The automated reviewer's 25 comments and its 47 inline findings are analysed separately. (B) Three AI coders labelled the kit. The two reviewers coded blind; the first coder knew the strata and gave only binary labels in the sample. The first coder also adjudicated the 44 disputed items with written rules and flagged 12 as ambiguous for the investigator. No human validated the codes.
+alt: Flow diagram. 779 comments split into 754 shared-account comments (719 on issues, 35 on pull requests) and 25 automated-reviewer comments. The 754 split into 79 correction-header matches and 675 non-matches; all 79 and a random 60 form a 139-item kit. A separate box notes 47 inline review findings as a separate population. The kit goes to three coders (first coder Claude Code, blind reviewers Codex and Antigravity), then to adjudication (95 unanimous, 44 disputed), giving header matches C 62, F 8, N 9 and random sample C 14, F 2, N 44, with 12 items flagged for the investigator, pending.
+sources: evidence/derived/summary.tsv; evidence/coding-kit/results/{adjudicated_summary,adjudication,adjudicated_labels}.tsv (main @ 4dc7f1f); evaluation.md "Evidence and freeze", "Definitions and classifiers"; register E06, E07, E15
+owner: Claude
+status: draft for Antigravity verification
+caveat: Counts read from the locked tables by make.py (asserts 139 kit items, 44 disputed, 12 flagged). Adjudicated labels are provisional until Rob resolves the 12 flagged items.

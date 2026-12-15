@@ -1,0 +1,10 @@
+id: fig-synthesis
+title: Observed, missing and proposed capabilities (Table 2 synthesis)
+takeaway: Agent Handoffs demonstrates durable context, cross-HPC routing, human gating, visible correction and separate PR review, while lacking machine actor identity, automatic activation, scheduler accounting and enforced consultation returns.
+placement: slide-only (or replaces Table 2, Rob's decision)
+caption: Synthesis of observed, missing and proposed capabilities across the four lifecycle domains (from Table 2 and Discussion, main @ 4dc7f1f). Solid cells denote demonstrated retrospective capabilities; dashed cells denote single-instance prospective observations or shared-account/unlinked-provenance limits; grey dashed cells denote absent features or missing return paths; dotted blue outlines mark design-only proposals not implemented or evaluated here (no #62 deployment is claimed). Provisional correction counts reflect the 12 flagged items (header C 58–63; sample C 13–16).
+alt: Matrix across four rows (continuity and cross-system coordination; correction, review and policy; identity, authority and provenance; compute and evaluation) and three columns (observed in record; missing or limited today; proposed extensions not implemented). Summarises frozen metrics including 70-day spans, 26 Setonix-Gadi routes, Case A 31-minute handoff, 62/79 and 14/60 correction-announcing comments, 47 PR findings, 43 of whose replies cite an existing commit to the flagged file (fix correctness not assessed), 754/779 shared-account comments, 2/9 unanswered Ask issues, and no scheduler-linked resource totals.
+sources: projects/LHASA-2027/shared/manuscript/sections/discussion.md (Table 2 & Discussion); projects/LHASA-2027/shared/evidence-register.tsv (E01–E15, C-A1–E4); projects/LHASA-2027/shared/evidence/derived/summary.tsv (main @ 4dc7f1f)
+owner: Antigravity
+status: ready for integration and peer cross-check
+caveat: Synthesises Table 2 and Discussion from the frozen retrospective record (1a8ca52) and bounded Case E cutoff (11:10 UTC, 2026-12-14). Proposed items are design requirements only; no #62 dispatcher implementation or post-cutoff evidence is included.

@@ -1,0 +1,58 @@
+% Requires \usepackage{tikz} in the manuscript preamble.
+\begin{figure}[tbp]
+  \centering
+  \begin{tikzpicture}[
+    box/.style={draw, rounded corners=2pt, align=center, minimum height=10mm, inner sep=4pt},
+    link/.style={->, >=stealth, thick},
+    labeltext/.style={font=\scriptsize, fill=white, inner sep=2pt},
+    every node/.style={font=\small}
+  ]
+    \node[box, text width=65mm] (human) at (0,4.6)
+      {Researcher\\Approves scope and execution};
+    \node[box, text width=40mm] (local) at (-3,2.8)
+      {Local agent\\Setonix workspace / Slurm};
+    \node[box, text width=40mm] (peer) at (3,2.8)
+      {Peer agent\\Gadi workspace / PBS};
+    \node[box, text width=67mm] (shared) at (0,0.8)
+      {Git branch and GitHub issue route header\\Context, evidence and decisions};
+    \node[box, text width=42mm] (external) at (-3,-1.5)
+      {External AI consultation\\Advice or return prompt};
+    \node[box, text width=48mm] (reviewer) at (3,-1.5)
+      {Optional automated PR review\\Findings and commit-linked replies};
+    \draw[link] (human.south west) -- (local.north);
+    \draw[link] (human.south east) -- (peer.north);
+    \draw[link, <->] (local.south) -- (shared.north west);
+    \draw[link, <->] (peer.south) -- (shared.north east);
+    \draw[link, <->] (shared.south west) -- (external.north);
+    \draw[link, <->] (shared.south east) --
+      node[labeltext, right] {separate PR invocation} (reviewer.north);
+  \end{tikzpicture}
+  \caption{Separately authorised workspaces share versioned context and issue records. External consultation and optional automated PR review provide distinct feedback paths.}
+  \Description{The researcher approves scope and execution. Local agents on Setonix and Gadi use their own workspaces and schedulers and exchange context via a Git branch and issue route header. External AI offers advice or a return prompt. A separately invoked pull request reviewer leaves findings that can receive commit-linked replies.}
+  \label{fig:architecture}
+\end{figure}
+
+\begin{figure}[tbp]
+  \centering
+  \begin{tikzpicture}[
+    protocol step/.style={draw, rounded corners=2pt, align=center, text width=34mm, minimum height=12mm, inner sep=3pt},
+    flow/.style={->, >=stealth, thick},
+    note/.style={font=\scriptsize, fill=white, inner sep=1pt},
+    every node/.style={font=\small}
+  ]
+    \node[protocol step] (frame) at (0,0) {Frame decision and select evidence};
+    \node[protocol step] (record) at (5.7,0) {Record question and link evidence};
+    \node[protocol step] (review) at (5.7,-2) {Review and\\return advice};
+    \node[protocol step] (resume) at (0,-2) {Resume locally and verify advice};
+    \node[protocol step] (update) at (0,-4) {Record outcome or open decision};
+    \draw[flow] (frame) -- (record);
+    \draw[flow] (record) -- (review);
+    \draw[flow] (review) -- node[note, above=4pt] {return advice} (resume);
+    \draw[flow] (resume) -- (update);
+    \draw[flow] (update.east) -- node[note, above] {if further review is needed}
+      (8.15,-4) |- (record.east);
+  \end{tikzpicture}
+  \caption{A consultation starts with a scoped decision and can recur when execution or review raises a new question. The arrows represent actions by people or agents.}
+  \Description{The protocol moves from framing a decision to recording the question and evidence, external review, local resumption and verification, and recording the outcome or open decision. Further review loops back to recording the next question and evidence.}
+  \label{fig:protocol}
+\end{figure}

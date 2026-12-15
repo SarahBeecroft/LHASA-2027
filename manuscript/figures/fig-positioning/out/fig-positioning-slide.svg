@@ -1,0 +1,566 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="960pt" height="540pt" viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 540 
+L 960 540 
+L 960 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 34.032 120.4875 
+L 173.568 120.4875 
+Q 179.04 120.4875 179.04 117.8145 
+L 179.04 71.928 
+Q 179.04 69.255 173.568 69.255 
+L 34.032 69.255 
+Q 28.56 69.255 28.56 71.928 
+L 28.56 117.8145 
+Q 28.56 120.4875 34.032 120.4875 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #f2f3f5; stroke: #555555; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 191.808 120.4875 
+L 360.528 120.4875 
+Q 366 120.4875 366 117.8145 
+L 366 71.928 
+Q 366 69.255 360.528 69.255 
+L 191.808 69.255 
+Q 186.336 69.255 186.336 71.928 
+L 186.336 117.8145 
+Q 186.336 120.4875 191.808 120.4875 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #f7f8fa; stroke: #6b6b6b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 378.768 120.4875 
+L 547.488 120.4875 
+Q 552.96 120.4875 552.96 117.8145 
+L 552.96 71.928 
+Q 552.96 69.255 547.488 69.255 
+L 378.768 69.255 
+Q 373.296 69.255 373.296 71.928 
+L 373.296 117.8145 
+Q 373.296 120.4875 378.768 120.4875 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #edf7f3; stroke: #009e73; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 565.728 120.4875 
+L 734.448 120.4875 
+Q 739.92 120.4875 739.92 117.8145 
+L 739.92 71.928 
+Q 739.92 69.255 734.448 69.255 
+L 565.728 69.255 
+Q 560.256 69.255 560.256 71.928 
+L 560.256 117.8145 
+Q 560.256 120.4875 565.728 120.4875 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #f9eef4; stroke: #cc79a7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 752.688 120.4875 
+L 925.968 120.4875 
+Q 931.44 120.4875 931.44 117.8145 
+L 931.44 71.928 
+Q 931.44 69.255 925.968 69.255 
+L 752.688 69.255 
+Q 747.216 69.255 747.216 71.928 
+L 747.216 117.8145 
+Q 747.216 120.4875 752.688 120.4875 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #eaf3fa; stroke: #0072b2; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 33.12 198.0045 
+L 174.48 198.0045 
+Q 179.04 198.0045 179.04 195.777 
+L 179.04 130.734 
+Q 179.04 128.5065 174.48 128.5065 
+L 33.12 128.5065 
+Q 28.56 128.5065 28.56 130.734 
+L 28.56 195.777 
+Q 28.56 198.0045 33.12 198.0045 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #f2f3f5; stroke: #555555; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 190.896 198.0045 
+L 361.44 198.0045 
+Q 366 198.0045 366 195.777 
+L 366 130.734 
+Q 366 128.5065 361.44 128.5065 
+L 190.896 128.5065 
+Q 186.336 128.5065 186.336 130.734 
+L 186.336 195.777 
+Q 186.336 198.0045 190.896 198.0045 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #ffffff; stroke: #e9e9e9; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 377.856 198.0045 
+L 548.4 198.0045 
+Q 552.96 198.0045 552.96 195.777 
+L 552.96 130.734 
+Q 552.96 128.5065 548.4 128.5065 
+L 377.856 128.5065 
+Q 373.296 128.5065 373.296 130.734 
+L 373.296 195.777 
+Q 373.296 198.0045 377.856 198.0045 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #ffffff; stroke: #e9e9e9; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 564.816 198.0045 
+L 735.36 198.0045 
+Q 739.92 198.0045 739.92 195.777 
+L 739.92 130.734 
+Q 739.92 128.5065 735.36 128.5065 
+L 564.816 128.5065 
+Q 560.256 128.5065 560.256 130.734 
+L 560.256 195.777 
+Q 560.256 198.0045 564.816 198.0045 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #ffffff; stroke: #e9e9e9; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 751.776 198.0045 
+L 926.88 198.0045 
+Q 931.44 198.0045 931.44 195.777 
+L 931.44 130.734 
+Q 931.44 128.5065 926.88 128.5065 
+L 751.776 128.5065 
+Q 747.216 128.5065 747.216 130.734 
+L 747.216 195.777 
+Q 747.216 198.0045 751.776 198.0045 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #eaf3fa; stroke: #0072b2; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 33.12 274.185 
+L 174.48 274.185 
+Q 179.04 274.185 179.04 271.9575 
+L 179.04 206.9145 
+Q 179.04 204.687 174.48 204.687 
+L 33.12 204.687 
+Q 28.56 204.687 28.56 206.9145 
+L 28.56 271.9575 
+Q 28.56 274.185 33.12 274.185 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #f2f3f5; stroke: #555555; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 190.896 274.185 
+L 361.44 274.185 
+Q 366 274.185 366 271.9575 
+L 366 206.9145 
+Q 366 204.687 361.44 204.687 
+L 190.896 204.687 
+Q 186.336 204.687 186.336 206.9145 
+L 186.336 271.9575 
+Q 186.336 274.185 190.896 274.185 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #ffffff; stroke: #e9e9e9; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 377.856 274.185 
+L 548.4 274.185 
+Q 552.96 274.185 552.96 271.9575 
+L 552.96 206.9145 
+Q 552.96 204.687 548.4 204.687 
+L 377.856 204.687 
+Q 373.296 204.687 373.296 206.9145 
+L 373.296 271.9575 
+Q 373.296 274.185 377.856 274.185 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #ffffff; stroke: #e9e9e9; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 564.816 274.185 
+L 735.36 274.185 
+Q 739.92 274.185 739.92 271.9575 
+L 739.92 206.9145 
+Q 739.92 204.687 735.36 204.687 
+L 564.816 204.687 
+Q 560.256 204.687 560.256 206.9145 
+L 560.256 271.9575 
+Q 560.256 274.185 564.816 274.185 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #ffffff; stroke: #e9e9e9; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 751.776 274.185 
+L 926.88 274.185 
+Q 931.44 274.185 931.44 271.9575 
+L 931.44 206.9145 
+Q 931.44 204.687 926.88 204.687 
+L 751.776 204.687 
+Q 747.216 204.687 747.216 206.9145 
+L 747.216 271.9575 
+Q 747.216 274.185 751.776 274.185 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #eaf3fa; stroke: #0072b2; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 33.12 350.3655 
+L 174.48 350.3655 
+Q 179.04 350.3655 179.04 348.138 
+L 179.04 283.095 
+Q 179.04 280.8675 174.48 280.8675 
+L 33.12 280.8675 
+Q 28.56 280.8675 28.56 283.095 
+L 28.56 348.138 
+Q 28.56 350.3655 33.12 350.3655 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #f2f3f5; stroke: #555555; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 190.896 350.3655 
+L 361.44 350.3655 
+Q 366 350.3655 366 348.138 
+L 366 283.095 
+Q 366 280.8675 361.44 280.8675 
+L 190.896 280.8675 
+Q 186.336 280.8675 186.336 283.095 
+L 186.336 348.138 
+Q 186.336 350.3655 190.896 350.3655 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #ffffff; stroke: #e9e9e9; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 377.856 350.3655 
+L 548.4 350.3655 
+Q 552.96 350.3655 552.96 348.138 
+L 552.96 283.095 
+Q 552.96 280.8675 548.4 280.8675 
+L 377.856 280.8675 
+Q 373.296 280.8675 373.296 283.095 
+L 373.296 348.138 
+Q 373.296 350.3655 377.856 350.3655 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #ffffff; stroke: #e9e9e9; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 564.816 350.3655 
+L 735.36 350.3655 
+Q 739.92 350.3655 739.92 348.138 
+L 739.92 283.095 
+Q 739.92 280.8675 735.36 280.8675 
+L 564.816 280.8675 
+Q 560.256 280.8675 560.256 283.095 
+L 560.256 348.138 
+Q 560.256 350.3655 564.816 350.3655 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #ffffff; stroke: #e9e9e9; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 751.776 350.3655 
+L 926.88 350.3655 
+Q 931.44 350.3655 931.44 348.138 
+L 931.44 283.095 
+Q 931.44 280.8675 926.88 280.8675 
+L 751.776 280.8675 
+Q 747.216 280.8675 747.216 283.095 
+L 747.216 348.138 
+Q 747.216 350.3655 751.776 350.3655 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #eaf3fa; stroke: #0072b2; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 33.12 426.546 
+L 174.48 426.546 
+Q 179.04 426.546 179.04 424.3185 
+L 179.04 359.2755 
+Q 179.04 357.048 174.48 357.048 
+L 33.12 357.048 
+Q 28.56 357.048 28.56 359.2755 
+L 28.56 424.3185 
+Q 28.56 426.546 33.12 426.546 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #f2f3f5; stroke: #555555; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 190.896 426.546 
+L 361.44 426.546 
+Q 366 426.546 366 424.3185 
+L 366 359.2755 
+Q 366 357.048 361.44 357.048 
+L 190.896 357.048 
+Q 186.336 357.048 186.336 359.2755 
+L 186.336 424.3185 
+Q 186.336 426.546 190.896 426.546 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #ffffff; stroke: #e9e9e9; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 377.856 426.546 
+L 548.4 426.546 
+Q 552.96 426.546 552.96 424.3185 
+L 552.96 359.2755 
+Q 552.96 357.048 548.4 357.048 
+L 377.856 357.048 
+Q 373.296 357.048 373.296 359.2755 
+L 373.296 424.3185 
+Q 373.296 426.546 377.856 426.546 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #ffffff; stroke: #e9e9e9; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 564.816 426.546 
+L 735.36 426.546 
+Q 739.92 426.546 739.92 424.3185 
+L 739.92 359.2755 
+Q 739.92 357.048 735.36 357.048 
+L 564.816 357.048 
+Q 560.256 357.048 560.256 359.2755 
+L 560.256 424.3185 
+Q 560.256 426.546 564.816 426.546 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #ffffff; stroke: #e9e9e9; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 751.776 426.546 
+L 926.88 426.546 
+Q 931.44 426.546 931.44 424.3185 
+L 931.44 359.2755 
+Q 931.44 357.048 926.88 357.048 
+L 751.776 357.048 
+Q 747.216 357.048 747.216 359.2755 
+L 747.216 424.3185 
+Q 747.216 426.546 751.776 426.546 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #eaf3fa; stroke: #0072b2; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 33.12 502.7265 
+L 174.48 502.7265 
+Q 179.04 502.7265 179.04 500.499 
+L 179.04 435.456 
+Q 179.04 433.2285 174.48 433.2285 
+L 33.12 433.2285 
+Q 28.56 433.2285 28.56 435.456 
+L 28.56 500.499 
+Q 28.56 502.7265 33.12 502.7265 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #f2f3f5; stroke: #555555; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 190.896 502.7265 
+L 361.44 502.7265 
+Q 366 502.7265 366 500.499 
+L 366 435.456 
+Q 366 433.2285 361.44 433.2285 
+L 190.896 433.2285 
+Q 186.336 433.2285 186.336 435.456 
+L 186.336 500.499 
+Q 186.336 502.7265 190.896 502.7265 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #ffffff; stroke: #e9e9e9; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 377.856 502.7265 
+L 548.4 502.7265 
+Q 552.96 502.7265 552.96 500.499 
+L 552.96 435.456 
+Q 552.96 433.2285 548.4 433.2285 
+L 377.856 433.2285 
+Q 373.296 433.2285 373.296 435.456 
+L 373.296 500.499 
+Q 373.296 502.7265 377.856 502.7265 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #ffffff; stroke: #e9e9e9; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 564.816 502.7265 
+L 735.36 502.7265 
+Q 739.92 502.7265 739.92 500.499 
+L 739.92 435.456 
+Q 739.92 433.2285 735.36 433.2285 
+L 564.816 433.2285 
+Q 560.256 433.2285 560.256 435.456 
+L 560.256 500.499 
+Q 560.256 502.7265 564.816 502.7265 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #ffffff; stroke: #e9e9e9; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 751.776 502.7265 
+L 926.88 502.7265 
+Q 931.44 502.7265 931.44 500.499 
+L 931.44 435.456 
+Q 931.44 433.2285 926.88 433.2285 
+L 751.776 433.2285 
+Q 747.216 433.2285 747.216 435.456 
+L 747.216 500.499 
+Q 747.216 502.7265 751.776 502.7265 
+z
+" clip-path="url(#pe04f49a849)" style="fill: #eaf3fa; stroke: #0072b2; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(84.79325 91.254875)">Scope</text>
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(70.524625 105.65475)">Dimension</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(212.67975 85.390625)">Routine Git / GitHub</text>
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(239.908 98.324875)">(Ram 2013;</text>
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(213.818125 111.603875)">Perez-Riverol 2016)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(405.03675 84.702)">Workflow Systems</text>
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(400.43425 97.918)">(Pegasus, Nextflow,</text>
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(386.6565 111.547)">Snakemake, Parsl, CWL)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(579.170125 85.83075)">Federated Middleware</text>
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(616.564125 97.918)">(Academy;</text>
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(584.843625 111.603875)">Kamatar et al. 2026)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(790.398 84.702)">Agent Handoffs</text>
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(803.210625 98.331)">(This Work;</text>
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(776.743625 111.134)">Coordination Layer)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 10.6px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(53.604031 159.779031)">Primary Problem</text>
+    <text style="font-weight: 700; font-size: 10.6px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(72.205375 173.567312)">Addressed</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(208.916266 154.199687)">Versioned code/text history</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(211.050828 166.909063)">and collaborative software</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(233.96675 177.719687)">issue/PR tracking</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(401.407141 154.199687)">Automating well-defined,</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(406.342359 165.959687)">repeatable task graphs</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(396.105188 177.719687)">across distributed compute</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(578.988234 154.199687)">Stateful programmatic agent</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(576.751844 166.909063)">coordination across federated</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(592.408875 178.169109)">HPC, labs &amp; data stores</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(774.522438 155.149062)">Cross-session &amp; cross-HPC</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(775.826297 166.909063)">scientific deliberation and</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(793.098797 177.719687)">decision continuity</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10.6px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(72.2385 237.027813)">Runtime &amp;</text>
+    <text style="font-weight: 700; font-size: 10.6px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(69.027859 249.747813)">Middleware</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(218.830344 236.260188)">Git repository + hosted</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(224.770828 248.584453)">issue/PR web service</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(398.055234 230.380188)">WMS engine + declarative</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(394.603031 242.140188)">workflow spec + container /</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(423.480109 254.849563)">cluster executor</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(596.942906 231.329563)">Dedicated distributed</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(595.884812 243.089563)">middleware &amp; stateful</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(579.743141 253.900188)">asynchronous runtime fabric</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(781.855594 231.329563)">Zero extra middleware:</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(780.449141 242.140188)">ordinary Git branches +</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(795.088656 254.464453)">GitHub issues/PRs</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 10.6px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(53.965094 313.208313)">HPC Execution &amp;</text>
+    <text style="font-weight: 700; font-size: 10.6px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(70.727172 325.928313)">Schedulers</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(227.109813 307.510063)">No native scheduler</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(215.455469 318.770109)">awareness; manual or CI</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(217.284547 330.080688)">triggered outside issues</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(394.504266 307.510063)">Submits &amp; tracks DAG tasks</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(400.349047 318.320688)">directly via SLURM / PBS /</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(424.321531 331.030063)">cloud executors</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(587.375656 306.560688)">Dispatches &amp; coordinates</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(584.623234 318.320688)">autonomous agent actions</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(583.056766 330.080688)">across federated endpoints</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(779.668203 307.124953)">Sits above SLURM / PBS:</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(773.480422 318.320688)">local CLI agents execute in</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(772.181156 330.080688)">site-authorised workspaces</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 10.6px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(43.225969 389.388813)">Trust &amp; Collaborator</text>
+    <text style="font-weight: 700; font-size: 10.6px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(75.134453 401.040531)">Boundary</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(214.512984 388.621188)">Shared repository access</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(210.543219 400.381188)">across project contributors</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(398.557484 382.741188)">Portable workflow specs &amp;</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(401.152188 394.501188)">configured site execution</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(436.082297 407.210563)">credentials</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(585.237266 383.690563)">Authenticated middleware</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(595.910844 394.501188)">endpoints exchanging</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(589.288187 406.261188)">programmatic messages</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(772.853375 383.190609)">External AI has no shell, FS</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(766.866188 394.501188)">or queue access; investigator</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(766.193969 406.261188)">relays prompts &amp; gates scope</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 10.6px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(54.799016 465.569313)">Artefact Roles &amp;</text>
+    <text style="font-weight: 700; font-size: 10.6px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(68.751266 478.126172)">Provenance</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(219.583719 458.921688)">Generic repo tree + PR</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(216.229516 470.681688)">history; no fixed handoff</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(253.932719 483.108547)">structure</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(399.792438 458.921688)">Pipeline specs + run logs;</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(405.5775 471.631063)">Workflow Run RO-Crate</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(413.383047 482.441688)">archival provenance</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(594.561812 458.921688)">Runtime agent state &amp;</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(602.652172 471.631063)">federated workflow</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(601.471578 482.441688)">provenance records</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(782.978766 458.959969)">PROJECT.md / shared/ /</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(775.788781 470.681688)">handoffs/ + off-repo data;</text>
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; fill: #222222" transform="translate(764.280672 483.391063)">mutable issues &amp; manual links</text>
+   </g>
+  </g>
+  <g id="text_31">
+   <text style="font-weight: 700; font-size: 18.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #222222" x="28.8" y="34.506387" transform="rotate(-0 28.8 34.506387)">Positioning Agent Handoffs: workflow systems &amp; federated middleware</text>
+  </g>
+  <g id="text_32">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b6b6b" x="28.8" y="55.237852" transform="rotate(-0 28.8 55.237852)">Slide-only architectural scope comparison from Section Related Work (functional boundaries, NOT a feature-completeness ranking).</text>
+  </g>
+  <g id="text_33">
+   <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b6b6b" x="28.8" y="528.12" transform="rotate(-0 28.8 528.12)">Sources: Related Work and verified primary bibliography. Agent Handoffs complements SLURM/WMSs above execution pipelines.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe04f49a849">
+   <rect x="24" y="64.8" width="912" height="445.5"/>
+  </clipPath>
+ </defs>
+</svg>

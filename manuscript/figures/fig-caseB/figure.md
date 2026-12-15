@@ -1,0 +1,10 @@
+id: fig-caseB
+title: A persistent error converted into durable policy (Case B)
+takeaway: A retracted value resurfaced because derived files were not regenerated; the fix spread through three levels of durable state, by human-approved edits, not model learning.
+placement: candidate, Case Studies (Case B)
+caption: Case B, at the abstract level cleared for publication. A claim retracted 18 minutes after it was posted resurfaced 25 days later: the generating script had been fixed the next day, but the derived files were not regenerated. A reviewer reading the durable thread caught the error. The correction then propagated at three levels of durable state: (1) the thread, (2) a project rule with a content-hash tool, whose two defects automated review found before merge, and (3) the shared policy installed into every CLI agent's configuration. Columns are ordered, not to scale. Later compliance with the rule was not measured.
+alt: Swimlane diagram with lanes for the executing agent, the durable record and reviewers. Day 0: the agent reports a failed method control and retracts it 18 minutes later because the input was mislabelled. Day 1: the script is fixed but derived files are not regenerated, leaving stale files. Day 25: the agent re-cites the retracted value from a stale row; a reviewer reading the thread flags it; the agent corrects it in the thread. Days 25 to 28: a project rule and content-hash tool, with automated review finding two defects fixed before merge. Day 28: a human-approved edit adds the rule to the shared policy for every CLI agent.
+sources: evidence/CASES.md (Case B table); evidence-register.tsv C-B1, C-B2 (main @ 4dc7f1f); evaluation.md Case B
+owner: Claude
+status: draft for Antigravity verification
+caveat: Day offsets from the record's UTC dates (10-07 = day 0; fix 10-08; catch 11-01; tool and policy merged 11-04). The reviewer's comment has no header, so human and external AI cannot be told apart (dashed outline). No project, sequence, control or score is shown.
