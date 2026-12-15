@@ -3,7 +3,8 @@ title: "Coordinating Long-Horizon Agentic Science with GitHub"
 
 author:
   - "George Bouras"
-  - "Robert A. Edwards
+  - "Sarah Beecroft"
+  - "Robert A. Edwards"
 keywords: [agentic AI, long-horizon scientific discovery, HPC, human-in-the-loop, provenance, Git]
 bibliography: references.bib
 link-citations: true
