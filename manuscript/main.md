@@ -56,7 +56,7 @@ and several systems aim to automate parts of the scientific process end to end
 long-horizon in a different sense. It is not one long unattended run but many
 short sessions over weeks, in which hypotheses are revised, controls fail and
 are repaired, computations move between machines, and a human decides what is
-worth the compute, what may be shared and what is true enough to report.
+worth the compute, what may be shared and what is true enough to report. This has been called the Picasso principle for AI [@Quake2026-dy].
 Workflow systems handle the parts of this work that have settled into a
 pipeline (Section "Related Work"). The parts that have not settled must
 survive between sessions: the current state of the question, the evidence
