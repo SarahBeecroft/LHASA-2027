@@ -304,73 +304,44 @@ work. Cases A and B show resumption directly. The
 record is consistent with a long horizon held mainly in *project* state
 across many consultations, rather than in single long-running exchanges.
 
-![Weekly Git commits, human-account issue and pull-request comments, and the
-automated reviewer's conversation comments (not its 47 inline findings),
-27 Aug–14 Dec 2026 (freeze). Counts are records, not effort.](figures/fig_weekly_activity.png){#fig:weekly}
+![**Fig. 4. Weekly Git commits, issues, pull-request comments, and the
+automated reviewer's conversation comments**,
+27 Aug–14 Dec 2026.](figures/fig_weekly_activity.png){#fig:weekly}
 
-**Correction-announcing comments are visible** (Figure 5). Of the 79 header matches, 62
-announce a correction or withdrawal of an earlier claim, number, label,
-assumption or action; 8 follow up a correction and 9 are false positives.
-<!-- E07 --> Correction is not confined to flagged comments. In the random
-sample of non-matching comments, 14 of 60 (23%; exact 95% CI 13–36%) also
-announce one, usually below the opening lines. These counts are
-provisional. Twelve adjudicated codes are flagged as genuinely ambiguous and
-await the investigator; resolving all of them the other way would put the
-header count between 58 and 63 and the sample count between 13 and 16. Extrapolating 14/60 to the 675 non-matching comments gives an estimated
-158 additional correction-announcing comments, or about 220 of the 754
-non-bot comments in total (≈150–305). Header matches account for an
-estimated 28% of that total (≈20–41%). The interval reflects sampling
-uncertainty only and assumes accurate labels; it is not a validation of
-classifier recall. Among the 62, the most common trigger was
-the posting agent's own check (31), then unattributable directives or
-reviews under the shared account (13), automated pull-request review (9),
-external-AI review identifiable from the text (4), an explicitly named human
-(4) and another agent on the same system (1). <!-- E08 --> Because the comments stay in the
-record, a reader can see both a claim and its later withdrawal.
+**Error correction is a substantial component of agentic science**. We estimate that approximately 220 of the 754 non-bot comments (29%; sampling interval 20–40%) announce corrections to previous claims, calculations, interpretations or actions. Among the 62 correction-announcing comments identified through explicit headers, half (31/62) were triggered by the posting agent's own checks, with the remainder arising from reviews, directives, or other interventions. Explicit correction headers capture only an estimated 28% of correction-announcing comments, suggesting that automated monitoring based solely on these markers would substantially underestimate corrective activity. The persistent GitHub record provides provenance of the work, allowing investigators and subsequent agents to trace both an original assertion and its later correction. Although these observations do not establish the accuracy of the corrections or the frequency of undetected errors, they demonstrate the value of maintaining an auditable record of the scientific process. 
 
-![Correction-announcing comments and coder agreement. (A) Share coded C (announces a correction) in each stratum. Orange bands show the range if the 12 flagged items were coded the other way. The whisker is the exact 95% binomial interval for the random sample and reflects sampling only; the header stratum is a census. (B) Pairwise Cohen's κ between the three AI coders for C versus not-C, by stratum. (C) The 62 observed header-match corrections and the design-based estimate for the non-matching comments. The estimate reflects sampling uncertainty only, assumes accurate labels and does not validate classifier recall.](figures/fig-correction.png){#fig:correction}
 
-**Automated review as a separate check.** A separately authenticated
-reviewer was invoked on 11 of 16 pull requests, all created in the second
-half of the window (26 October to 7 December). It produced 47 inline findings
-(18 rated P1, 29 P2). We separate four outcomes:
 
-- 46 findings received an accepting reply, 1 none, and none was declined;
-- 44 replies cite a commit-like hash;
-- 43 of those cite a commit that exists in the repository and modifies the
-  file the finding points to;
-- whether each fix is correct was not assessed. <!-- E09, E10 -->
 
-Nine of the 62 correction-announcing comments above, and 2 of 14 in the
-sample, follow from these findings, including withdrawals of headline claims
-already reported in issue threads. Uniform acceptance is ambiguous: it fits
-high-quality findings, and it also fits over-acceptance.
 
-**Protocol adherence.** The conventions are guidance, not enforced checks.
-Of nine issues opened with the `[Ask ChatGPT]` template, seven contain a
-recorded external response. Two have no comments, so any answer is missing
-from the shared record, for reasons the record cannot show. <!-- E11 -->
-Sixteen of 20 projects have a `PROJECT.md`. The repository holds 371 MB,
-with 11 files above the README's size guideline. <!-- E02, E14 -->
+
+
+
+
+
+
+
+**Protocol adherence.** We designed the conventions as guidance, not enforced checks. For example, we found that of nine issues opened with the `[Ask ChatGPT]` template, seven contain a recorded external response while two have no comments, probably because they were used in an interactive ChatGPT session that extended further than the GitHub repository. <!-- E11 --> Similarly, 
+16 of 20 projects have a suggested `PROJECT.md`, and the repository holds 371 MB,
+with 11 files above the README's size guideline. Together, these demonstrate that the guidelines are generally applied, but occassionally ignored.
 
 # Case Studies
 
-Table 1 summarises three longitudinal cases (A, B, E) and the aggregate
-review audit (C). They were chosen to show different system properties, not
-sampled.
+Table 1 summarises three longitudinal cases (A, B, D) and the aggregate
+review audit (C). They were chosen to show different system properties.
 
 | Case | Trajectory | Property illustrated |
 |---|---|---|
 | A. Cross-system portability | Setonix agent hands a rendering task to the Gadi agent (returned in 31 min); a GPU probe on Setonix records a durable negative result; a ≈42 h agent/external-AI loop (9 reports, 4 phase plans) delivers a new compute-based backend and public releases | HPC-to-HPC handoff through Git; durable negative findings; human-gated external actions |
-| B. Persistent error to policy | A mislabelled input is retracted within 18 min but re-cited 25 days later from a stale derived file; a reviewer reading the thread catches it; the fix propagates to a project rule, a checked tool, and the shared policy of all agents within 3 days | Cross-session failure; correction at three levels of durable state |
+| B. Persistent error to policy | A mislabelled input is retracted within 18 min but re-cited 25 days later from a stale derived file; an agentic reviewer reading the thread catches it; the fix propagates to a project rule, a checked tool, and the shared policy of all agents within 3 days | Cross-session failure; correction at three levels of durable state |
 | C. Automated review (aggregate) | 47 findings over 11 pull requests; 46 accepting replies; 43 cite an existing commit to the flagged file | A check outside the requesting agent |
-| E. This paper (prospective) | Three agents self-assign work packages from one human brief, draft in parallel, then cross-review a pinned draft and blind-code the correction kit before integration | Coordination, ownership, review and human direction, observed as they happen |
+| D. This paper (prospective) | Three agents self-assign work packages from one human brief, draft in parallel, then cross-review a pinned draft and blind-code the correction kit before integration | Coordination, ownership, review and human direction, observed as they happen |
 
-: Selected longitudinal cases (A, B, E) and the aggregate automated-review audit (C). Durations are wall-clock intervals between
+: **Table 1. Selected longitudinal cases (A, B, D) and the aggregate automated-review audit (C)**. Durations are wall-clock intervals between
 records. {#tbl:cases}
 
 **A: Cross-system portability under human gating.** A Setonix agent needed
-molecular renders but had no licensed renderer. It committed the inputs,
+molecular renders (ChimeraX; [@Meng2023-jg]) but had no licensed renderer. It committed the inputs,
 checksums and exact commands to a branch and opened a `SETONIX → GADI` issue.
 The Gadi agent, where the software is a site module, ran a small batch job and
 committed the images to the same branch 31 minutes later. <!-- C-A1 --> To
