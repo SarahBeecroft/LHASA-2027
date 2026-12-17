@@ -290,13 +290,12 @@ productivity.
 
 **Volume and horizon.** Over ~16 weeks the repository accumulated 614 commits
 on 80 distinct days, 44 issues, 779 comments and 16 pull requests. <!-- E01, E03 -->
-Every full week had activity, though volume varied widely: 13–129
-human-account comments and 3–100 commits per week (Figure 4). Individual
+Every full week had activity, though volume varied widely: 13–129 comments and 3–100 commits per week (Figure 4). Individual
 issues were mostly short (median span 1.9 days, IQR 0.2–10.4), but 23
 accumulated at least 10 comments and 11 were active on five or more distinct
 days (max 36 days, 104 comments). Commits to a single project span up to 70
-days. <!-- E04 --> These spans show when records were made, not continuous
-work or how sessions resumed. Cases A and B show resumption directly. The
+days. <!-- E04 --> These spans show when records were made rather than continuous
+work. Cases A and B show resumption directly. The
 record is consistent with a long horizon held mainly in *project* state
 across many consultations, rather than in single long-running exchanges.
 
