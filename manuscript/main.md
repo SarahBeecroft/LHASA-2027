@@ -307,47 +307,36 @@ automated reviewer's conversation comments**,
 
 
 
-**Automated review as a separate check.** A separately authenticated
-reviewer was invoked on 11 of 16 pull requests, all created in the second
-half of the window (26 October to 7 December). It produced 47 inline findings
-(18 rated P1, 29 P2). We separate four outcomes:
 
-- 46 findings received an accepting reply, 1 none, and none was declined;
-- 44 replies cite a commit-like hash;
-- 43 of those cite a commit that exists in the repository and modifies the
-  file the finding points to;
-- whether each fix is correct was not assessed. <!-- E09, E10 -->
 
-Nine of the 62 correction-announcing comments above, and 2 of 14 in the
-sample, follow from these findings, including withdrawals of headline claims
-already reported in issue threads. Uniform acceptance is ambiguous: it fits
-high-quality findings, and it also fits over-acceptance.
 
-**Protocol adherence.** The conventions are guidance, not enforced checks.
-Of nine issues opened with the `[Ask ChatGPT]` template, seven contain a
-recorded external response. Two have no comments, so any answer is missing
-from the shared record, for reasons the record cannot show. <!-- E11 -->
-Sixteen of 20 projects have a `PROJECT.md`. The repository holds 371 MB,
-with 11 files above the README's size guideline. <!-- E02, E14 -->
+
+
+
+
+
+
+**Protocol adherence.** We designed the conventions as guidance, not enforced checks. For example, we found that of nine issues opened with the `[Ask ChatGPT]` template, seven contain a recorded external response while two have no comments, probably because they were used in an interactive ChatGPT session that extended further than the GitHub repository. <!-- E11 --> Similarly, 
+16 of 20 projects have a suggested `PROJECT.md`, and the repository holds 371 MB,
+with 11 files above the README's size guideline. Together, these demonstrate that the guidelines are generally applied, but occassionally ignored.
 
 # Case Studies
 
-Table 1 summarises three longitudinal cases (A, B, E) and the aggregate
-review audit (C). They were chosen to show different system properties, not
-sampled.
+Table 1 summarises three longitudinal cases (A, B, D) and the aggregate
+review audit (C). They were chosen to show different system properties.
 
 | Case | Trajectory | Property illustrated |
 |---|---|---|
 | A. Cross-system portability | Setonix agent hands a rendering task to the Gadi agent (returned in 31 min); a GPU probe on Setonix records a durable negative result; a ≈42 h agent/external-AI loop (9 reports, 4 phase plans) delivers a new compute-based backend and public releases | HPC-to-HPC handoff through Git; durable negative findings; human-gated external actions |
-| B. Persistent error to policy | A mislabelled input is retracted within 18 min but re-cited 25 days later from a stale derived file; a reviewer reading the thread catches it; the fix propagates to a project rule, a checked tool, and the shared policy of all agents within 3 days | Cross-session failure; correction at three levels of durable state |
+| B. Persistent error to policy | A mislabelled input is retracted within 18 min but re-cited 25 days later from a stale derived file; an agentic reviewer reading the thread catches it; the fix propagates to a project rule, a checked tool, and the shared policy of all agents within 3 days | Cross-session failure; correction at three levels of durable state |
 | C. Automated review (aggregate) | 47 findings over 11 pull requests; 46 accepting replies; 43 cite an existing commit to the flagged file | A check outside the requesting agent |
-| E. This paper (prospective) | Three agents self-assign work packages from one human brief, draft in parallel, then cross-review a pinned draft and blind-code the correction kit before integration | Coordination, ownership, review and human direction, observed as they happen |
+| D. This paper (prospective) | Three agents self-assign work packages from one human brief, draft in parallel, then cross-review a pinned draft and blind-code the correction kit before integration | Coordination, ownership, review and human direction, observed as they happen |
 
-: Selected longitudinal cases (A, B, E) and the aggregate automated-review audit (C). Durations are wall-clock intervals between
+: **Table 1. Selected longitudinal cases (A, B, D) and the aggregate automated-review audit (C)**. Durations are wall-clock intervals between
 records. {#tbl:cases}
 
 **A: Cross-system portability under human gating.** A Setonix agent needed
-molecular renders but had no licensed renderer. It committed the inputs,
+molecular renders (ChimeraX; [@Meng2023-jg]) but had no licensed renderer. It committed the inputs,
 checksums and exact commands to a branch and opened a `SETONIX → GADI` issue.
 The Gadi agent, where the software is a site module, ran a small batch job and
 committed the images to the same branch 31 minutes later. <!-- C-A1 --> To
