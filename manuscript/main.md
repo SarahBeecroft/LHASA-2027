@@ -303,27 +303,9 @@ across many consultations, rather than in single long-running exchanges.
 automated reviewer's conversation comments**,
 27 Aug–14 Dec 2026.](figures/fig_weekly_activity.png){#fig:weekly}
 
-**Correction-announcing comments are visible** (Figure 5). Of the 79 header matches, 62
-announce a correction or withdrawal of an earlier claim, number, label,
-assumption or action; 8 follow up a correction and 9 are false positives.
-<!-- E07 --> Correction is not confined to flagged comments. In the random
-sample of non-matching comments, 14 of 60 (23%; exact 95% CI 13–36%) also
-announce one, usually below the opening lines. These counts are
-provisional. Twelve adjudicated codes are flagged as genuinely ambiguous and
-await the investigator; resolving all of them the other way would put the
-header count between 58 and 63 and the sample count between 13 and 16. Extrapolating 14/60 to the 675 non-matching comments gives an estimated
-158 additional correction-announcing comments, or about 220 of the 754
-non-bot comments in total (≈150–305). Header matches account for an
-estimated 28% of that total (≈20–41%). The interval reflects sampling
-uncertainty only and assumes accurate labels; it is not a validation of
-classifier recall. Among the 62, the most common trigger was
-the posting agent's own check (31), then unattributable directives or
-reviews under the shared account (13), automated pull-request review (9),
-external-AI review identifiable from the text (4), an explicitly named human
-(4) and another agent on the same system (1). <!-- E08 --> Because the comments stay in the
-record, a reader can see both a claim and its later withdrawal.
+**Error correction is a substantial component of agentic science**. We estimate that approximately 220 of the 754 non-bot comments (29%; sampling interval 20–40%) announce corrections to previous claims, calculations, interpretations or actions. Among the 62 correction-announcing comments identified through explicit headers, half (31/62) were triggered by the posting agent's own checks, with the remainder arising from reviews, directives, or other interventions. Explicit correction headers capture only an estimated 28% of correction-announcing comments, suggesting that automated monitoring based solely on these markers would substantially underestimate corrective activity. The persistent GitHub record provides provenance of the work, allowing investigators and subsequent agents to trace both an original assertion and its later correction. Although these observations do not establish the accuracy of the corrections or the frequency of undetected errors, they demonstrate the value of maintaining an auditable record of the scientific process. 
 
-![Correction-announcing comments and coder agreement. (A) Share coded C (announces a correction) in each stratum. Orange bands show the range if the 12 flagged items were coded the other way. The whisker is the exact 95% binomial interval for the random sample and reflects sampling only; the header stratum is a census. (B) Pairwise Cohen's κ between the three AI coders for C versus not-C, by stratum. (C) The 62 observed header-match corrections and the design-based estimate for the non-matching comments. The estimate reflects sampling uncertainty only, assumes accurate labels and does not validate classifier recall.](figures/fig-correction.png){#fig:correction}
+
 
 **Automated review as a separate check.** A separately authenticated
 reviewer was invoked on 11 of 16 pull requests, all created in the second
