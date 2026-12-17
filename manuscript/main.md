@@ -3,50 +3,55 @@ title: "Coordinating Long-Horizon Agentic Science with GitHub"
 
 author:
   - name: George Bouras
-    affiliations: [1, 2]
+    affiliations:
+        ref: 1
+        ref: 2
     orcid: "0000-0002-5885-4186"
-    email: "george.bouras@adelaide.edu.au"
+    email: george.bouras@adelaide.edu.au
 
   - name: Sarah Beecroft
-    affiliations: [3]
+    affiliations:
+        ref: 3
     orcid: "0000-0002-3935-2279"
-    email: "sarah.beecroft@csiro.au"
+    email: sarah.beecroft@csiro.au
 
   - name: Robert A. Edwards
-    affiliations: [4, 5]
+    affiliations:
+        ref: 4
+        ref: 5
     orcid: "0000-0001-8383-8949"
-    email: "robert.edwards@flinders.edu.au"
+    email: robert.edwards@flinders.edu.au
     corresponding: true
 
 affiliations:
     - id: 1
-    department: Discipline of Surgery, School of Medicine
-    institution: College of Health, Adelaide University
-    city: Adelaide
-    state: South Australia
-    zip: 5000
-    country: Australia
+      department: Discipline of Surgery, School of Medicine
+      institution: College of Health, Adelaide University
+      city: Adelaide
+      state: South Australia
+      zip: 5000
+      country: Australia
 
     - id: 2
-    department: Department of Surgery- Otolaryngology Head and Neck Surgery and the Basil Hetzel Institute for Translational Health Research
-    institution: The Queen Elizabeth Hospital, Central Adelaide Local Health Network
-    city: Adelaide
-    state: South Australia
-    zip: 5000
-    country: Australia
+      department: Department of Surgery- Otolaryngology Head and Neck Surgery and the Basil Hetzel Institute for Translational Health Research
+      institution: The Queen Elizabeth Hospital, Central Adelaide Local Health Network
+      city: Adelaide
+      state: South Australia
+      zip: 5000
+      country: Australia
 
     - id: 3
-    institution: Pawsey Supercomputing Research Centre,
-    city: Perth
-    state: Western Australia
-    country: Australia
+      institution: Pawsey Supercomputing Research Centre,
+      city: Perth
+      state: Western Australia
+      country: Australia
 
     - id: 4
-    department: College of Science and Engineering
-    institution: Flinders University
-    city: Adelaide
-    state: South Australia
-    country: Australia
+      department: College of Science and Engineering
+      institution: Flinders University
+      city: Adelaide
+      state: South Australia
+      country: Australia
 
   - id: 5
     institution: Flinders Accelerator for Microbiome Exploration
