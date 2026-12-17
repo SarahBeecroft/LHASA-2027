@@ -71,9 +71,9 @@ relays prompts, sets scope and approves publication and other
 external actions.
 The coordination layer does not automatically activate agents or dispatch
 jobs. Its purpose is to preserve what the next session, agent or person
-needs to recover (Figure 1).
+needs to recover (Fig. 1).
 
-![Illustrative project continuity across interrupted sessions on two HPC systems. Git tracks context and evidence, while issues record dialogue and human decisions. Authoritative data and full analyses remain in the research workspaces. Gaps and spacing represent no measured durations.](figures/fig-horizon.png){#fig:horizon}
+![**Fig. 1. Coordination of the Long Horizon Agentic Scientific Applications using GitHub issues and multiple compute resources**. Git tracks context and evidence, while issues record dialogue and human decisions. Authoritative data and full analyses remain in the research workspaces. ](figures/fig-coordination.png){#fig:coordination}
 
 In this paper we explore the outcomes of nearly 800 issue and pull requests over a 16 weeks period, exploring the Git history to ask three questions:
 
@@ -132,7 +132,7 @@ Agent Handoffs builds on ordinary Git and GitHub primitives without requiring RD
 
 # Architecture and Handoff Protocol
 
-Agent Handoffs uses Git for versioned project context and evidence and GitHub issues for asynchronous consultation. The research workspace remains authoritative for source data, complete results, and executable analyses. A local CLI agent works in that workspace and can submit jobs through the site's scheduler. An external AI collaborator reviews a scoped question against the evidence it has. The researcher can relay prompts between sessions and record decisions about scope, compute, or dissemination. [The architecture figure](#fig:architecture) shows how those responsibilities and records fit together.
+Agent Handoffs uses Git for versioned project context and evidence and GitHub issues for asynchronous consultation. The research workspace remains authoritative for source data, complete results, and executable analyses. A local CLI agent works in that workspace and can submit jobs through the site's scheduler. An external AI collaborator reviews a scoped question against the evidence it has. The researcher can relay prompts between sessions and record decisions about scope, compute, or dissemination. [Fig. 2](#fig:architecture) shows how those responsibilities and records fit together.
 
 A peer handoff connects agents in separately authorised HPC workspaces. In the Setonix–Gadi case, a Git branch carried durable context and a GitHub issue route header directed the next agent to the relevant project and evidence. Each agent used its local execution environment and site scheduler (Slurm or PBS). The researcher retained authority over scope and execution in each workspace.
 
@@ -149,11 +149,11 @@ The requesting agent usually opens the issue in the source project's tracker for
 
 The requesting agent records the current state, the decision under review, supporting evidence, and its own assessment. An external collaborating agent with access can inspect that material and return an interpretation, critique, or proposed next step, interacting with the researcher for direct feedback. This feedback loop is critical to keep the agents on track, to address unforeseen challenges, and to monitor the progress towards the goals of the project. The workflow provides a self-contained return prompt addressed to the requesting agent that the researcher can paste it into the CLI session. Alternatively, the researcher or external agent may also update the GitHub issue with a longer instruction, and the remote agents requested to `check the issue` for new updates and additional work. In our use, a single project issue can hold multiple consultation and progress updates, and be accessed by multiple independent agents. An issue, therefore, usually outlasts any one consultation.
 
-When resuming, a local agent can recover the objective, evidence and open decision from the recorded state, inspect the authoritative workspace, and act within its permissions. Follow-up evidence may prompt another consultation or be incorporated into durable project context. [The protocol figure](#fig:protocol) depicts these steps as a conceptual protocol. Issue updates do not dispatch jobs or reconcile scheduler state. The Git and issue records support reconstruction of documented decisions, with gaps wherever exchanges, edits, workspace state, or execution outcomes were not captured.
+When resuming, a local agent can recover the objective, evidence, and open decision from the recorded state, inspect the authoritative workspace, and act within its permissions. Follow-up evidence may prompt another consultation or be incorporated into durable project context ([Fig. 3](#fig:protocol)). Issue updates do not dispatch jobs or reconcile scheduler states as that resides with the remote agents. The Git and issue records support reconstruction of documented decisions, with gaps wherever exchanges, edits, workspace state, or execution outcomes were not captured, providing provenance for long horizon agentic scientific applications.
 
-![Separately authorised workspaces share versioned context and issue records. External consultation and optional automated PR review provide distinct feedback paths.](figures/fig_architecture.png){#fig:architecture}
+![**Fig. 2. Separately authorised workspaces share versioned context and issue records.** External consultation and optional automated PR review provide distinct feedback paths.](figures/fig_architecture.png){#fig:architecture}
 
-![A consultation starts with a scoped decision and can recur when execution or review raises a new question. The arrows represent actions by people or agents.](figures/fig_protocol.png){#fig:protocol}
+![**Fig. 3. The agentic protocol.** A consultation starts with a scoped decision and can recur when execution or review raises a new question. The arrows represent actions by people or agents.](figures/fig_protocol.png){#fig:protocol}
 
 <!-- Editable source for both figures: sections/architecture-figures.tex. -->
 
@@ -175,26 +175,25 @@ Revised after the two independent reviews (#61; response-to-reviewers in
 
 # Deployment and Evaluation Methods
 
-**Deployment.** The system has been used by one research group from 27 August
+**Deployment.** The system has been used by our research group from 27 August
 to 14 December 2026 (the freeze date of this analysis), across 20 project
 directories that range from infrastructure engineering to microbial genomics
 and structural bioinformatics. <!-- E01, E02 --> Requesting agents were Claude
-Code and Codex CLI sessions running on two national HPC systems with different
+Code, Gemini Antigravity, and Codex CLI sessions running on two national HPC systems with different
 schedulers and accelerators: Setonix (Pawsey; Slurm; AMD MI250X) and Gadi
 (NCI; PBS; NVIDIA GPUs). The external collaborator was predominantly ChatGPT.
-A separately authenticated automated reviewer (Codex code review) was invoked
+A separately authenticated automated reviewer (Codex code review in the GitHub cloud) was invoked
 on pull requests. Twenty of the 44 issues reference both HPC systems. <!-- E05 -->
 
 **Evidence and freeze.** We analyse the repository as a retrospective
-operational record, frozen at one commit (`1a8ca52`; the full hash, cutoff
-and inclusion rules are in the artifact's methods supplement). GitHub records count if they were
+operational record frozen at one commit. GitHub records count if they were
 created at or before that commit's time (14 December 2026, 04:24 UTC).
 Extraction ran 30 minutes later, so text edited after creation appears in
 its extracted form. A read-only script extracts Git history and the GitHub
 issue, comment, pull-request and review records, and emits aggregate tables
 without comment text or titles. *Comments* (779) are records from GitHub's
-issue-comment interface: 719 human-account comments on issues, 35 on
-pull-request conversations, and 25 by the automated reviewer. The reviewer's
+issue-comment interface: 719 comments were on issues, 35 on
+pull-request conversations, and 25 by the automated cloud reviewer. The reviewer's
 47 inline code findings are a separate population. The preparation of this
 paper is analysed separately as a prospective case (Case E). Its project
 directory and tracking issue are excluded from the retrospective totals; a
@@ -209,12 +208,12 @@ correction keyword. Neither pattern is an exhaustive classifier. The unit is the
 correction can be announced in several comments, and we have no rule to
 link them into distinct events. All 79 header matches, together with a
 simple random sample of 60 of the 675 non-matching human-account comments,
-were coded by three AI coders. The two review agents coded the shuffled,
-unlabelled kit blind. The first author's agent had coded earlier, knowing
+were coded by three AI coders. The first agent had coded the comments earlier, knowing
 which stratum each comment came from; it assigned C/F/N and a trigger to
 header matches but only a binary label, without trigger, to the sample.
 The reviewers assigned C (announces a correction), F (follows up one) or N
-(neither), with a trigger for each C. Trigger agreement is conditional on
+(neither), with a trigger for each C.  The two review agents coded the shuffled,
+unlabelled kit blind. Trigger agreement is conditional on
 both coders assigning C and a trigger. Because the original non-match
 sample was coded only as C versus not-C, we harmonised all three coders'
 labels to that binary endpoint for comparison. Pairwise agreement was
@@ -226,11 +225,9 @@ codebook with written rules. The adjudicator was also the first coder, and
 12 genuinely ambiguous items are reported as such. Agreement among AI coders
 is not independent human validation.
 
-**What cannot be measured.** Three properties of the record limit evaluation,
-and we state them up front.
+**What cannot be measured.** Three properties of the record limit evaluation.
 
-1. *Attribution.* Agents, the external AI's relayed text and the human
-   investigator all post under one GitHub identity (754 of 779 comments; 611
+1. *Attribution.* The human investigator owns the GitHub account and all agents are authenticated against that, and thus agents, the external AI's relayed text and the human investigator all post under one GitHub identity (754 of 779 comments; 611
    of 614 commits). Only 97 non-bot comments carry an explicit route header,
    so per-agent rates cannot be computed. <!-- E06 -->
 2. *Time.* Timestamps record when artifacts were written, not active agent,
@@ -244,7 +241,7 @@ productivity.
 
 # Operational Evidence
 
-**Volume and horizon.** Over 15.5 weeks the repository accumulated 614 commits
+**Volume and horizon.** Over ~16 weeks the repository accumulated 614 commits
 on 80 distinct days, 44 issues, 779 comments and 16 pull requests. <!-- E01, E03 -->
 Every full week had activity, though volume varied widely: 13–129
 human-account comments and 3–100 commits per week (Figure 4). Individual
