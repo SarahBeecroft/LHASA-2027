@@ -299,9 +299,9 @@ work. Cases A and B show resumption directly. The
 record is consistent with a long horizon held mainly in *project* state
 across many consultations, rather than in single long-running exchanges.
 
-![Weekly Git commits, human-account issue and pull-request comments, and the
-automated reviewer's conversation comments (not its 47 inline findings),
-27 Aug–14 Dec 2026 (freeze). Counts are records, not effort.](figures/fig_weekly_activity.png){#fig:weekly}
+![**Fig. 4. Weekly Git commits, issues, pull-request comments, and the
+automated reviewer's conversation comments**,
+27 Aug–14 Dec 2026.](figures/fig_weekly_activity.png){#fig:weekly}
 
 **Correction-announcing comments are visible** (Figure 5). Of the 79 header matches, 62
 announce a correction or withdrawal of an earlier claim, number, label,
